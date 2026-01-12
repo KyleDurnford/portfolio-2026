@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Orange County Parcel Checker - Kyle Durnford">
+    <title>Orange County Parcel Checker - Kyle Durnford</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Back Link -->
+        <a href="../index.html" class="back-link">← Back to Home</a>
+
+        <!-- Project Header -->
+        <header class="project-header fade-in">
+            <h1>Orange County Parcel Checker</h1>
+            <p>High-performance data visualization rendering 500,000+ parcels with AutoCAD integration</p>
+
+            <div class="project-tags">
+                <span class="tag">Angular</span>
+                <span class="tag">ArcGIS JS SDK</span>
+                <span class="tag">AutoCAD Design Automation API</span>
+                <span class="tag">Performance Optimization</span>
+                <span class="tag">TypeScript</span>
+            </div>
+
+            <div class="project-links">
+                <a href="https://www.esri.com/en-us/about/events/uc/overview" class="project-button" target="_blank"
+                    rel="noopener noreferrer">Featured at Esri UC</a>
+            </div>
+        </header>
+
+        <!-- Featured Section -->
+        <section class="featured-section fade-in">
+            <div class="featured-badge">Featured at Esri User Conference Plenary</div>
+            <img src="../assets/images/esriconf.jpg"
+                alt="Orange County Parcel Checker featured at Esri User Conference Plenary Session"
+                class="project-image featured-image">
+            <div class="featured-video-cta">
+                <h3>Watch the Presentation</h3>
+                <p>See the Orange County Parcel Checker in action during the Esri User Conference plenary session.</p>
+                <a href="https://mediaspace.esri.com/media/1_ajewiic7?kalturaSeekFrom=180&kalturaClipTo=304&kalturaStartTime=0"
+                    target="_blank" rel="noopener noreferrer" class="project-button video-button">
+                    <span class="button-icon">▶</span> Watch Plenary Presentation (2 min clip)
+                </a>
+            </div>
+        </section>
+
+        <!-- Project Content -->
+        <article class="project-content fade-in">
+            <h2>Project Overview</h2>
+            <p>
+                The Orange County Parcel Checker is a high-performance geospatial web application developed
+                for Orange County, Florida, that visualizes and manages over 500,000 parcel records with
+                dynamic overlays and real-time CAD integration. As the lead frontend developer at Silvacom Ltd.,
+                I built an Angular application featuring optimized data visualization, custom interactive charts,
+                and groundbreaking AutoCAD Design Automation API integration for real-time CAD-to-web synchronization.
+            </p>
+            <p>
+                The application's innovative approach to handling massive datasets and CAD integration earned
+                it a featured spot in the Esri User Conference plenary session, showcasing it as a cutting-edge
+                example of modern GIS web development to thousands of attendees.
+            </p>
+
+            <h2>The Challenge</h2>
+            <p>
+                Orange County needed a performant web application to visualize and query over 500,000 parcel
+                records with multiple data overlays, while also providing real-time synchronization with AutoCAD
+                files used by surveyors and engineers. The challenge was rendering this massive dataset smoothly
+                in a web browser while maintaining responsive interaction, and pioneering an integration with
+                AutoCAD Design Automation API that had never been attempted at this scale.
+            </p>
+
+            <h2>My Solution</h2>
+            <p>
+                I architected and built a highly optimized Angular application with multiple performance
+                and integration innovations:
+            </p>
+            <ul>
+                <li><strong>Performance-Optimized Rendering:</strong> Built custom rendering strategies using ArcGIS JS
+                    SDK with progressive loading, viewport culling, and LOD (Level of Detail) techniques to smoothly
+                    render 500,000+ parcels</li>
+                <li><strong>AutoCAD Integration:</strong> Pioneered integration with AutoCAD Design Automation API for
+                    real-time CAD-to-web synchronization, allowing surveyors to see CAD changes reflected instantly in
+                    the web application</li>
+                <li><strong>Custom Data Visualization:</strong> Developed interactive charts and tables for analyzing
+                    parcel data, zoning information, and property attributes</li>
+                <li><strong>Dynamic Overlays:</strong> Implemented system for toggling multiple data layers including
+                    zoning, flood zones, infrastructure, and historical data</li>
+                <li><strong>Advanced Query Tools:</strong> Built sophisticated search and filter capabilities for
+                    finding parcels by attributes, spatial queries, and complex boolean logic</li>
+            </ul>
+
+            <!-- Placeholder for project image -->
+            <!-- <img src="../assets/images/project3-screenshot.png" alt="Project Three Screenshot" class="project-image"> -->
+
+            <h2>Key Features</h2>
+            <ul>
+                <li><strong>500,000+ Parcels:</strong> High-performance rendering of massive parcel datasets with smooth
+                    60fps interactions</li>
+                <li><strong>AutoCAD Integration:</strong> Real-time synchronization between CAD files and web
+                    visualization using AutoCAD Design Automation API</li>
+                <li><strong>Interactive Data Viz:</strong> Custom charts and tables for analyzing parcel attributes,
+                    zoning, and property data</li>
+                <li><strong>Dynamic Overlays:</strong> Toggle between multiple data layers including zoning districts,
+                    flood zones, and infrastructure</li>
+                <li><strong>Advanced Search:</strong> Sophisticated query tools with spatial search, attribute
+                    filtering, and boolean logic</li>
+                <li><strong>Responsive Performance:</strong> Progressive loading and viewport culling for instant map
+                    interactions</li>
+            </ul>
+
+            <h2>Technical Implementation</h2>
+            <p>
+                The application is built with Angular and TypeScript, utilizing RxJS for reactive state management
+                and event handling. The ArcGIS JS SDK provides the mapping foundation, but the real innovation lies
+                in the custom performance optimizations I implemented to handle the massive dataset.
+            </p>
+            <p>
+                I developed custom rendering strategies including viewport-based culling (only rendering visible
+                parcels), progressive loading (loading data in chunks as users pan), and Level of Detail (LOD)
+                techniques that simplify geometry based on zoom level. These optimizations ensure the application
+                maintains 60fps even when visualizing hundreds of thousands of parcels simultaneously.
+            </p>
+            <p>
+                The AutoCAD Design Automation API integration was particularly challenging and innovative. I built
+                a system that monitors CAD files for changes, processes them through AutoCAD's cloud service,
+                converts the output to web-compatible formats, and synchronizes the visualization in real-time.
+                This allows field engineers to see their CAD updates reflected in the web application within seconds.
+            </p>
+
+            <h2>Data Visualization & UX</h2>
+            <p>
+                Beyond the mapping interface, I created custom data visualizations including:
+            </p>
+            <ul>
+                <li>Interactive charts showing parcel distribution by zoning type</li>
+                <li>Timeline visualizations for historical property data</li>
+                <li>Sortable, filterable data tables with virtualization for performance</li>
+                <li>Summary statistics dashboards with real-time updates based on selected parcels</li>
+            </ul>
+            <p>
+                These visualizations provide multiple ways to understand and analyze the data, making the
+                application valuable for diverse user groups including planners, surveyors, and public officials.
+            </p>
+
+            <h2>Recognition & Impact</h2>
+            <p>
+                The Orange County Parcel Checker's innovative approach to handling massive datasets and its
+                groundbreaking AutoCAD integration earned it a featured spot in the Esri User Conference plenary
+                session. Being showcased to thousands of GIS professionals validated the technical innovations
+                and performance optimizations that make the application exceptional.
+            </p>
+            <p>
+                The application successfully serves Orange County staff, surveyors, engineers, and the public,
+                providing instant access to comprehensive parcel information with interactive visualizations.
+                The AutoCAD integration eliminated manual data synchronization workflows, saving countless hours
+                of work and reducing errors.
+            </p>
+
+            <h2>Key Takeaways</h2>
+            <p>
+                This project pushed the boundaries of web-based GIS performance and taught me advanced optimization
+                techniques for handling massive datasets in the browser. The AutoCAD Design Automation API integration
+                required creative problem-solving and pioneering work with an API that had limited documentation for
+                web integration use cases.
+            </p>
+            <p>
+                I gained deep expertise in performance profiling, identifying bottlenecks, and implementing targeted
+                optimizations. The experience of having my work featured at a major industry conference reinforced
+                the value of pushing technical boundaries and sharing innovative solutions with the broader community.
+            </p>
+        </article>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; <span id="year"></span> Kyle Durnford. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

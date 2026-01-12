@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Indigenous Communities Spatial Viewer - Kyle Durnford">
+    <title>Indigenous Communities Spatial Viewer - Kyle Durnford</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Back Link -->
+        <a href="../index.html" class="back-link">← Back to Home</a>
+
+        <!-- Project Header -->
+        <header class="project-header fade-in">
+            <h1>Indigenous Communities Spatial Viewer (ICSV)</h1>
+            <p>Full-stack geospatial application visualizing spatial data from Indigenous communities across Alberta</p>
+
+            <div class="project-tags">
+                <span class="tag">Angular</span>
+                <span class="tag">ArcGIS JS SDK</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">AWS</span>
+                <span class="tag">CI/CD</span>
+            </div>
+
+            <div class="project-links">
+                <a href="https://silvacom.com" class="project-button" target="_blank" rel="noopener noreferrer">Company Website</a>
+            </div>
+        </header>
+
+        <!-- Project Content -->
+        <article class="project-content fade-in">
+            <h2>Overview</h2>
+            <p>
+                The Indigenous Communities Spatial Viewer (ICSV) is a full-stack geospatial web application
+                developed for Silvacom Ltd. to visualize and analyze spatial data from Indigenous communities
+                across Alberta. As the lead full-stack developer, I built an Angular-based frontend with
+                interactive ArcGIS maps and a Node.js/Express backend with optimized PostgreSQL data pipelines.
+            </p>
+            <p>
+                The application serves as a critical tool for Indigenous communities, government agencies,
+                and stakeholders to access, visualize, and analyze spatial data including land use, resources,
+                infrastructure, and cultural sites across Alberta.
+            </p>
+
+            <h2>The Challenge</h2>
+            <p>
+                Indigenous communities needed a centralized platform to visualize complex spatial data from
+                multiple sources. The challenge was aggregating data from disparate systems, presenting it
+                through an intuitive interface, and ensuring performance with large datasets while maintaining
+                data security and access controls.
+            </p>
+
+            <h2>My Approach</h2>
+            <p>
+                I architected and built a full-stack solution with three core components:
+            </p>
+            <ul>
+                <li><strong>Angular Frontend:</strong> Built with ArcGIS JS SDK for interactive mapping with custom layer controls, filtering tools, and data query interfaces</li>
+                <li><strong>RESTful API:</strong> Node.js/Express backend serving geospatial data with optimized query performance</li>
+                <li><strong>Data Pipeline:</strong> SQL-based ETL processes aggregating data from multiple sources with caching strategies for performance</li>
+                <li><strong>AWS Infrastructure:</strong> Deployed on AWS (S3, EC2, CloudFront) with CI/CD pipelines for automated deployment</li>
+                <li><strong>AI-Assisted Development:</strong> Leveraged Claude Code and Cursor to accelerate feature development and code refactoring</li>
+            </ul>
+
+            <!-- Placeholder for project image -->
+            <!-- <img src="../assets/images/project1-screenshot.png" alt="Project One Screenshot" class="project-image"> -->
+
+            <h2>Key Features</h2>
+            <ul>
+                <li><strong>Interactive Mapping:</strong> ArcGIS JS SDK integration with custom layer controls, toggles, and spatial query tools</li>
+                <li><strong>Custom Filtering:</strong> Advanced filtering interface allowing users to query and display specific data subsets</li>
+                <li><strong>Data Query Interface:</strong> User-friendly tools for searching and analyzing spatial attributes</li>
+                <li><strong>Optimized Data Serving:</strong> Caching strategies and query optimization for fast data retrieval</li>
+                <li><strong>Multi-Source Integration:</strong> ETL pipelines aggregating data from multiple PostgreSQL sources</li>
+                <li><strong>Secure Access:</strong> Role-based access controls for sensitive Indigenous community data</li>
+            </ul>
+
+            <h2>Technical Highlights</h2>
+            <p>
+                The frontend leverages Angular's component architecture with RxJS for reactive state management.
+                ArcGIS JS SDK powers the interactive mapping features with custom widgets for layer control and
+                data filtering. The UI is fully responsive and optimized for desktop workflows.
+            </p>
+            <p>
+                The backend RESTful API is built with Node.js and Express, serving geospatial data from PostgreSQL
+                with PostGIS extensions. I implemented SQL-based data pipelines that aggregate information from
+                multiple sources, with Redis caching for frequently accessed datasets to reduce database load and
+                improve response times.
+            </p>
+            <p>
+                The application is deployed on AWS infrastructure using S3 for data storage, EC2 for hosting, and
+                CloudFront CDN for global content delivery. I established CI/CD pipelines for automated testing
+                and deployment, ensuring reliable and fast iteration cycles.
+            </p>
+
+            <h2>Impact & Results</h2>
+            <p>
+                The ICSV application successfully provides Indigenous communities and stakeholders across Alberta
+                with a powerful tool for visualizing and analyzing spatial data. The optimized data pipelines and
+                caching strategies enable fast queries even with large datasets, while the intuitive interface
+                makes complex geospatial data accessible to non-technical users.
+            </p>
+            <p>
+                The CI/CD pipeline reduced deployment time significantly, allowing for rapid iteration and feature
+                releases. The use of AI-assisted development tools like Claude Code and Cursor accelerated
+                development velocity, particularly during code refactoring and feature implementation phases.
+            </p>
+
+            <h2>Key Takeaways</h2>
+            <p>
+                This project deepened my expertise in geospatial web development and full-stack architecture.
+                Working with ArcGIS JS SDK taught me advanced mapping techniques and performance optimization
+                strategies for rendering large spatial datasets. I gained valuable experience designing and
+                implementing ETL pipelines, and learned how to effectively leverage AI development tools to
+                accelerate feature development while maintaining code quality.
+            </p>
+        </article>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; <span id="year"></span> Kyle Durnford. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

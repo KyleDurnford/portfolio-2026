@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="iRacing Endurance Manager - Kyle Durnford">
+    <title>iRacing Endurance Manager - Kyle Durnford</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Back Link -->
+        <a href="../index.html" class="back-link">← Back to Home</a>
+
+        <!-- Project Header -->
+        <header class="project-header fade-in">
+            <h1>iRacing Endurance Manager</h1>
+            <p>Full-stack endurance racing coordination platform with real-time telemetry and F1-inspired dashboards</p>
+
+            <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
+                <span class="tag">WebSocket</span>
+                <span class="tag">AWS</span>
+                <span class="tag">iRacing SDK</span>
+                <span class="tag">OAuth 2.0</span>
+            </div>
+
+            <div class="project-links">
+                <a href="#" class="project-button" target="_blank" rel="noopener noreferrer">Coming Soon</a>
+            </div>
+        </header>
+
+        <!-- Project Content -->
+        <article class="project-content fade-in">
+            <h2>Overview</h2>
+            <p>
+                iRacing Endurance Manager is a comprehensive web application I designed and built to help endurance
+                racing teams coordinate multi-driver races in iRacing. The platform solves the complex logistics of
+                12-24 hour races where multiple drivers share a single car, handling everything from scheduling to
+                real-time telemetry analysis.
+            </p>
+            <p>
+                The application features an F1-inspired telemetry dashboard with live track visualization, automatic
+                fuel calculations, lap timing analysis, and team coordination tools. It's designed to become your
+                team's digital pit wall, providing all the data and coordination tools needed to execute a successful
+                endurance race strategy.
+            </p>
+
+            <h2>The Problem</h2>
+            <p>
+                Endurance racing teams in iRacing face significant coordination challenges during 12-24 hour races.
+                Multiple drivers need to coordinate schedules across different time zones, track fuel consumption
+                in real-time, analyze performance data, and manage pit strategy - all while racing. Existing tools
+                were either too basic or required complex manual configuration.
+            </p>
+            <p>
+                Teams needed a unified platform that could handle driver scheduling, provide professional-grade
+                telemetry during races, and work seamlessly without requiring extensive setup before each race.
+            </p>
+
+            <h2>My Solution</h2>
+            <p>
+                I architected and built a full-stack platform with three core systems:
+            </p>
+            <ul>
+                <li><strong>Team Coordination System:</strong> Visual 24-hour timeline showing driver availability with automatic timezone conversion, race scheduling with conflict detection, and team management using iRacing Team IDs</li>
+                <li><strong>Real-Time Telemetry Dashboard:</strong> F1-inspired interface with live track maps, fuel calculator with automatic pit window calculations, sector-by-sector lap timing, live standings tower, and head-to-head competitor analysis</li>
+                <li><strong>Practice & Setup Management:</strong> Practice session logging, car setup file storage (.sto files), performance benchmarking, and historical data retention</li>
+                <li><strong>Zero-Configuration Architecture:</strong> Automatically constructs race identifiers from iRacing's SessionUniqueID and TeamID - no manual setup required</li>
+                <li><strong>OAuth Integration:</strong> Seamless iRacing authentication without storing passwords</li>
+            </ul>
+
+            <h2>F1-Inspired Dashboard</h2>
+            <p>
+                The real-time telemetry dashboard brings professional racing data visualization to iRacing endurance teams.
+                Designed with an F1 pit wall aesthetic, it provides instant access to critical race data.
+            </p>
+            <img src="../assets/images/dashboard.png" alt="iRacing Endurance Manager - F1-inspired telemetry dashboard with live timing, fuel calculator, and track map" class="project-image">
+
+            <h2>Key Features</h2>
+            <ul>
+                <li><strong>Live Track Map:</strong> SVG-based track visualization with real-time car positions and sector highlighting</li>
+                <li><strong>Smart Fuel Calculator:</strong> Real-time fuel consumption tracking with automatic pit window calculations</li>
+                <li><strong>Lap Timing Analysis:</strong> Sector-by-sector performance with color-coded comparisons against personal best</li>
+                <li><strong>Standings Tower:</strong> Live race positions with gap analysis and class grouping</li>
+                <li><strong>Pit Status Monitor:</strong> Tire temperatures and wear data during pit stops</li>
+                <li><strong>Driver Scheduling:</strong> Visual timeline with timezone conversion for international teams</li>
+                <li><strong>Team Management:</strong> Join teams using iRacing Team IDs, manage rosters, track performance</li>
+                <li><strong>Setup Sharing:</strong> Store and share car setup files (.sto) across the team</li>
+            </ul>
+
+            <h2>Setup Management & Practice</h2>
+            <p>
+                The setup management system allows teams to store, share, and analyze car setups across all team members.
+                Track performance data across practice sessions, compare setups, and identify what works best for each driver
+                and track combination. The interface provides quick access to all setup files with searchable metadata and
+                performance statistics.
+            </p>
+            <img src="../assets/images/setup.png" alt="iRacing Endurance Manager - Setup management interface showing car setup library and performance data" class="project-image">
+
+            <h2>Technical Architecture</h2>
+            <p>
+                The frontend is built with React and TypeScript, featuring a meticulously crafted F1-style interface
+                using the Oxanium font family. The design philosophy emphasizes high information density with maximum
+                data visibility - all text is bold and uppercase, using high contrast bright green (#00ff00) on deep
+                black (#0a0a0a) backgrounds with consistent 10px spacing throughout.
+            </p>
+            <p>
+                The backend uses Node.js/Express with PostgreSQL for structured data storage and Redis for real-time
+                hot data caching. WebSocket connections via Socket.io provide live telemetry streaming at 60Hz with
+                less than 100ms latency. The iRacing SDK captures real-time telemetry during races, while the iRacing
+                API provides historical data, team rosters, and race results.
+            </p>
+            <p>
+                The infrastructure is deployed on AWS (US-East-2) using EC2 with Auto Scaling Groups and RDS for
+                the database. This architecture is designed to handle hundreds of concurrent races with automatic
+                scaling based on demand. OAuth 2.0 integration with iRacing provides seamless authentication without
+                storing user passwords.
+            </p>
+
+            <h2>Design Philosophy</h2>
+            <p>
+                The entire application follows a comprehensive style guide inspired by professional F1 team telemetry
+                displays. Every design decision prioritizes clarity and information density:
+            </p>
+            <ul>
+                <li>All text uses bold, uppercase Oxanium font for instant readability</li>
+                <li>High contrast color scheme ensures visibility in any lighting condition</li>
+                <li>Maximum data visibility without clutter - information-dense but organized</li>
+                <li>Consistent 10px gaps throughout for visual rhythm</li>
+                <li>Desktop-first responsive design with mobile adaptations</li>
+                <li>Professional racing aesthetic matching real pit wall displays</li>
+            </ul>
+
+            <h2>Technical Innovations</h2>
+            <p>
+                The zero-configuration architecture is a key innovation - the system automatically constructs race
+                identifiers from iRacing's built-in SessionUniqueID and TeamID, eliminating manual setup. This was
+                challenging because the iRacing SDK only provides detailed data for the player's car, requiring
+                creative workarounds to provide comprehensive team data.
+            </p>
+            <p>
+                The real-time telemetry system processes 60Hz updates from the iRacing SDK, performs calculations
+                for fuel consumption, lap predictions, and tire wear, then streams updates via WebSocket with
+                sub-100ms latency. Redis caching ensures hot data is instantly available while PostgreSQL handles
+                historical persistence.
+            </p>
+            <p>
+                The fuel calculator uses machine learning-inspired algorithms to predict consumption based on track
+                conditions, driving style, and stint length, automatically calculating optimal pit windows and
+                providing alerts when fuel strategy adjustments are needed.
+            </p>
+
+            <h2>Business Model</h2>
+            <p>
+                The application uses a freemium structure with team-based pricing:
+            </p>
+            <ul>
+                <li><strong>Free Tier:</strong> One active race with basic features for teams to try the platform</li>
+                <li><strong>Pro Tier:</strong> $4.99 per team per month with volume discounts (20% off at 5+ teams)</li>
+                <li><strong>No Per-User Fees:</strong> Pricing scales with team count, not individual users</li>
+                <li><strong>Stripe Integration:</strong> Secure payment processing with automatic billing</li>
+            </ul>
+            <p>
+                The pricing model recognizes that endurance racing teams often have multiple drivers but want
+                predictable costs. Volume discounts encourage racing organizations with multiple teams to adopt
+                the platform across their entire organization.
+            </p>
+            <img src="../assets/images/teams.png" alt="iRacing Endurance Manager - Team management interface showing subscription tiers and team roster" class="project-image">
+
+            <h2>Integration Ecosystem</h2>
+            <p>
+                The platform integrates with multiple services to provide a seamless experience:
+            </p>
+            <ul>
+                <li><strong>iRacing OAuth 2.0:</strong> Secure authentication using official iRacing credentials</li>
+                <li><strong>iRacing SDK:</strong> Real-time telemetry capture at 60Hz during active races</li>
+                <li><strong>iRacing API:</strong> Historical race data, team rosters, driver stats, and results</li>
+                <li><strong>Stripe API:</strong> Secure payment processing and subscription management</li>
+                <li><strong>Discord API:</strong> Optional bot for schedule queries and race notifications</li>
+            </ul>
+
+            <h2>Performance & Scale</h2>
+            <p>
+                The application is architected for scale from day one. AWS Auto Scaling Groups automatically
+                provision additional EC2 instances during high-demand periods (like major endurance events).
+                Redis caching reduces database load for frequently accessed data, and WebSocket connection
+                pooling ensures efficient resource usage.
+            </p>
+            <p>
+                The frontend uses React performance optimizations including memoization, virtualization for
+                large lists, and efficient SVG rendering for track maps. Chart.js or Recharts handles data
+                visualization with hardware-accelerated rendering for smooth 60fps updates.
+            </p>
+
+            <h2>Current Status & Vision</h2>
+            <p>
+                The application is currently in active development, with core features implemented and tested
+                with beta racing teams. The F1-inspired dashboard is fully functional, real-time telemetry
+                streaming is operational, and team coordination features are being refined based on user feedback.
+            </p>
+            <p>
+                Future enhancements include AI-powered strategy recommendations, predictive pit stop timing,
+                advanced competitor analysis, integration with team voice communication platforms, and mobile
+                apps for iOS and Android to monitor races on the go.
+            </p>
+
+            <h2>Key Takeaways</h2>
+            <p>
+                Building iRacing Endurance Manager taught me valuable lessons about real-time data streaming,
+                WebSocket architecture, and designing interfaces for high-pressure, data-intensive environments.
+                Working with the iRacing SDK's constraints required creative problem-solving to provide comprehensive
+                team data when only the player's car telemetry is available.
+            </p>
+            <p>
+                The project deepened my expertise in React performance optimization, real-time architectures,
+                and payment integration with Stripe. Designing the F1-inspired interface taught me the importance
+                of information hierarchy and the power of consistent design systems in creating professional-grade
+                applications.
+            </p>
+        </article>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; <span id="year"></span> Kyle Durnford. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
